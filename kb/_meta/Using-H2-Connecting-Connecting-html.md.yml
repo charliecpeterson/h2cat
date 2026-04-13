@@ -1,0 +1,9 @@
+path: kb/docs/Using-H2-Connecting-Connecting-html.md
+type: doc
+topic: login
+scope: cluster
+priority: high
+cluster: hoffman2
+recency: 2024-01-01
+source: https://www.hoffman2.idre.ucla.edu/Using-H2/Connecting/Connecting.html
+tags: [login, ssh, connect]

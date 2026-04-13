@@ -1,0 +1,59 @@
+# TODO
+
+## Done
+- [x] Create Rust repo scaffold (`h2-assist/`)
+- [x] Add CLI skeleton and subcommands
+- [x] Add config loader with default LLM endpoint
+- [x] Add HTTP client stub with health check
+- [x] Add minimal TUI layout stub (ratatui)
+- [x] Rename app to `h2-assist`
+- [x] Add backend scaffold (FastAPI `/health` and `/api/v1/chat`)
+- [x] Add sample config file (`config.toml.example`)
+- [x] Implement `/api/v1/chat` request/response and wire `query`
+- [x] Add basic TUI input + message history
+- [x] Add backend sessions and client session tracking
+- [x] Add TUI status line with backend health/latency
+- [x] Add usage metrics event logging (no chat text)
+- [x] Add terminal pane (PTY) with input/output
+- [x] Add command validation flow (preview + confirm)
+- [x] Add minimal tests for config + API client
+- [x] Add chat-to-terminal actions (`/term` and Ctrl-R)
+- [x] Add confirmation gate for AI-suggested terminal commands
+- [x] Add auto-approve toggle for suggested commands
+- [x] Add allowlist gating for auto-approve
+- [x] Make auto-approve allowlist configurable
+- [x] Add auto-approve default setting
+- [x] Add in-TUI help modal
+- [x] Add input history for chat and terminal
+- [x] Add command palette
+- [x] Add copy last assistant response to clipboard
+- [x] Add agent mode toggle in TUI
+- [x] Add agent mode banner warning
+- [x] Add agent mode status styling and approval indicator
+- [x] Add approve-all label hints in help/palette
+- [x] Add command palette actions for save/clear session
+- [x] Add recent session list overlay
+
+## Remaining
+- [x] Add embeddings + vector store for semantic retrieval
+- [x] Implement policy enforcement for exec validation (allow/deny + path rules)
+- [x] Wire real LLM call in backend and map response to chat format
+- [x] Add auth + RBAC integration (user identity, roles, tokens)
+- [ ] Implement ticket submission connector (Jitbit API or sendmail)
+- [x] Build file context picker + snippet preview in TUI
+- [x] Add context pack assembly (sources + snippets + policies)
+- [x] Add context snippet size caps and secret redaction
+- [x] Add per-file context include/exclude toggles
+- [x] Add context file allowlist prefixes
+- [x] Show file size and modified time in context list
+- [x] Add context preview modal
+- [x] Implement session load from backend in client
+- [ ] Add executor service or safe proxy for command execution
+- [ ] Add structured audit log retention policy + export
+- [x] Add deployment scripts/docs for backend service
+- [x] Add minimal KB ingestion script (markdown to JSON chunks)
+- [x] Add YAML metadata overrides and token estimation for KB ingestion
+- [x] Add basic website crawler to seed KB docs
+- [x] Add crawler allow/deny prefixes and robots.txt notice
+- [x] Add basic retrieval from `index.json` in backend chat
+- [x] Add BM25 retrieval on `index.json`

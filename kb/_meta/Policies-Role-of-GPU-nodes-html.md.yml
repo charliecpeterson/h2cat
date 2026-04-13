@@ -1,0 +1,9 @@
+path: kb/docs/Policies-Role-of-GPU-nodes-html.md
+type: policy
+topic: gpu
+scope: cluster
+priority: high
+cluster: hoffman2
+recency: 2024-01-01
+source: https://www.hoffman2.idre.ucla.edu/Policies/Role-of-GPU-nodes.html
+tags: [gpu, policy, cuda]

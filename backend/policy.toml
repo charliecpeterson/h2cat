@@ -1,0 +1,25 @@
+version = "1.0"
+
+[commands]
+allow = [
+  "squeue",
+  "sacct",
+  "scontrol show job",
+  "module avail",
+  "module list",
+  "pwd",
+  "ls",
+  "whoami",
+  "hostname",
+  "df -h"
+]
+deny = [
+  "sudo",
+  "rm -rf",
+  "nc",
+  "curl | sh"
+]
+
+[paths]
+allow_prefix = ["/u/home", "/scratch"]
+deny_prefix = ["/etc", "/root", "/var/log"]

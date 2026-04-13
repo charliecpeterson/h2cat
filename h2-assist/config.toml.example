@@ -1,0 +1,19 @@
+server_url = "http://localhost:8080"
+request_timeout_secs = 60
+auto_approve_default = false
+auto_approve_allowlist = [
+  "squeue",
+  "sacct",
+  "scontrol show job",
+  "module avail",
+  "module list",
+  "pwd",
+  "ls",
+  "whoami",
+  "hostname",
+  "df -h"
+]
+context_allow_prefix = [
+  "/u/home",
+  "/scratch"
+]

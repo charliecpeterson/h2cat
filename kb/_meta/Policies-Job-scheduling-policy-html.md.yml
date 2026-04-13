@@ -1,0 +1,9 @@
+path: kb/docs/Policies-Job-scheduling-policy-html.md
+type: policy
+topic: slurm
+scope: cluster
+priority: high
+cluster: hoffman2
+recency: 2024-01-01
+source: https://www.hoffman2.idre.ucla.edu/Policies/Job-scheduling-policy.html
+tags: [slurm, policy, scheduling]

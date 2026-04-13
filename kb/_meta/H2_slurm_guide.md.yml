@@ -1,0 +1,9 @@
+path: kb/docs/slurm/H2_slurm_guide.md
+type: doc
+topic: slurm
+scope: cluster
+priority: high
+cluster: hoffman2
+recency: 2025-01-01
+source: local
+tags: [slurm, sbatch, squeue, sacct, job]
